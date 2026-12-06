@@ -1,0 +1,32 @@
+# Machine-specific: holds the local Android SDK path (and your username)
+local.properties
+
+# Gradle / Kotlin caches and build output
+.gradle/
+.kotlin/
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Built packages
+*.apk
+*.aab
+
+# Signing keys: never commit
+*.jks
+*.keystore
+keystore.properties
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+
+# Local tool state
+.impeccable/
+.claude/
+
+# OS clutter
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Cream from the first frame, so no white flash before the views draw. -->
+    <style name="Theme.SocialBlocker" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/icon_background</item>
+        <item name="android:colorAccent">#B8321E</item>
+        <item name="android:colorEdgeEffect">#B8321E</item>
+    </style>
+</resources>

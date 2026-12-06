@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Social Blocker</string>
+    <string name="service_description">Blocks Instagram, YouTube, X and LinkedIn during the hours set in the app.</string>
+</resources>
